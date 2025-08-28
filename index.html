@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>WebGPU Ray Tracer</title>
+  <style>
+    body { margin: 0; overflow: hidden; }
+    canvas { width: 50vw; height: 50vh; display: block; }
+  </style>
+</head>
+<body>
+  <!-- ✅ Added id="myCanvas" -->
+      <div id="container">
+        <h1>Blank Canvas:</h1>
+        <canvas id="gfx-main" width="512" height = "512"></canvas>
+        <h2>Sphere COunt</h2><span id="sphere-count"></span>
+        <h2>Triangle COunt</h2><span id="triangle-count"></span>
+        <h2>Render Time</h2><span id="render-time">ms</span>
+    </div>
+
+  <!-- <div id="app"></div> -->
+
+  <!-- ✅ Defer not required, because you're using type="module" (good) -->
+  <script type="module" src="./src/main.js"></script>
+</body>
+</html>
